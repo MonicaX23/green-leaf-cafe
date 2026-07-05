@@ -1,0 +1,422 @@
+/* Green Leaf Café - main stylesheet
+   Colour theme: dark green, cream, white, warm brown */
+
+/* ---------- Reset and base rules ---------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Colour variables */
+  --dark-green: #1e3a2b;
+  --deep-green: #142a1e;
+  --cream: #f8f4e9;
+  --white: #ffffff;
+  --warm-brown: #8a5a3b;
+  --dark-brown: #6e4630;
+  --soft-green: #e3ecdf;
+  --text-dark: #26261f;
+  --text-light: #f4efe2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-dark);
+  background-color: var(--cream);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- Clear focus styles for accessibility ---------- */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--warm-brown);
+  outline-offset: 2px;
+}
+
+/* ---------- Layout helper ---------- */
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ---------- Header and navigation ---------- */
+
+.site-header {
+  background-color: var(--dark-green);
+  color: var(--text-light);
+  padding: 1.25rem 0;
+  border-bottom: 4px solid var(--warm-brown);
+}
+
+.site-header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--text-light);
+  text-decoration: none;
+}
+
+.site-name span {
+  color: #c9dfc4;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.main-nav a {
+  display: block;
+  color: var(--text-light);
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.main-nav a:hover {
+  background-color: var(--deep-green);
+  text-decoration: underline;
+}
+
+/* Active page link: colour plus underline, so it does not
+   rely on colour alone */
+.main-nav a.active {
+  background-color: var(--cream);
+  color: var(--dark-green);
+  text-decoration: underline;
+}
+
+/* ---------- Hero section ---------- */
+
+.hero {
+  background-color: var(--deep-green);
+  color: var(--text-light);
+  text-align: center;
+  padding: 3.5rem 0;
+}
+
+.hero h1 {
+  font-size: 2.25rem;
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 40rem;
+  margin: 0 auto 1.75rem auto;
+}
+
+/* Smaller page banner used on inner pages */
+.page-banner {
+  background-color: var(--deep-green);
+  color: var(--text-light);
+  text-align: center;
+  padding: 2.25rem 0;
+}
+
+.page-banner h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Buttons ---------- */
+
+.button {
+  display: inline-block;
+  background-color: var(--warm-brown);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: var(--dark-brown);
+  text-decoration: underline;
+}
+
+/* ---------- Main content sections ---------- */
+
+main {
+  padding-bottom: 3rem;
+}
+
+.section {
+  padding: 2.5rem 0;
+}
+
+.section h2 {
+  color: var(--dark-green);
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid var(--warm-brown);
+  display: inline-block;
+  padding-bottom: 0.25rem;
+}
+
+.section p {
+  margin-bottom: 1rem;
+  max-width: 45rem;
+}
+
+.section-image {
+  margin: 1.5rem 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--soft-green);
+}
+
+/* ---------- Cards ---------- */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.card {
+  background-color: var(--white);
+  border: 2px solid var(--soft-green);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.card h3 {
+  color: var(--dark-green);
+  margin-bottom: 0.5rem;
+}
+
+/* Menu item cards */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.menu-item {
+  background-color: var(--white);
+  border: 2px solid var(--soft-green);
+  border-left: 6px solid var(--warm-brown);
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+}
+
+.menu-item h3 {
+  color: var(--dark-green);
+  margin-bottom: 0.25rem;
+}
+
+.menu-item .price {
+  display: block;
+  font-weight: 700;
+  color: var(--warm-brown);
+  margin-top: 0.5rem;
+}
+
+/* ---------- Highlight / offer box ---------- */
+
+.offer-box {
+  background-color: var(--soft-green);
+  border: 2px solid var(--dark-green);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  max-width: 45rem;
+}
+
+.offer-box h2 {
+  border-bottom: none;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Contact form ---------- */
+
+.contact-form {
+  background-color: var(--white);
+  border: 2px solid var(--soft-green);
+  border-radius: 12px;
+  padding: 1.5rem;
+  max-width: 34rem;
+  margin-top: 1.25rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  color: var(--dark-green);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.7rem;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid #b8c7b3;
+  border-radius: 8px;
+  background-color: var(--cream);
+}
+
+.form-group textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+/* Success message: hidden until the form is submitted */
+.success-message {
+  display: none;
+  background-color: var(--soft-green);
+  border: 2px solid var(--dark-green);
+  border-radius: 8px;
+  color: var(--text-dark);
+  font-weight: 700;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.success-message.visible {
+  display: block;
+}
+
+/* ---------- Contact details list ---------- */
+
+.contact-details {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.contact-details li {
+  background-color: var(--white);
+  border: 2px solid var(--soft-green);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  max-width: 34rem;
+}
+
+.contact-details strong {
+  color: var(--dark-green);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  background-color: var(--dark-green);
+  color: var(--text-light);
+  padding: 2rem 0;
+  border-top: 4px solid var(--warm-brown);
+  text-align: center;
+}
+
+.site-footer p {
+  margin-bottom: 0.4rem;
+}
+
+.site-footer a {
+  color: #c9dfc4;
+}
+
+.footer-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.copyright {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #cfd8cb;
+}
+
+/* ---------- Responsive design ---------- */
+
+/* Tablet screens */
+@media (max-width: 800px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .site-header .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Navigation stacks neatly on small screens */
+  .main-nav ul {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+  }
+
+  .main-nav a {
+    padding: 0.75rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 2.5rem 0;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .section {
+    padding: 1.75rem 0;
+  }
+}

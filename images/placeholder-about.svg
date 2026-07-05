@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Café storefront with striped awning and a leaf sign">
+  <rect width="800" height="300" fill="#e3ecdf"/>
+  <!-- Building -->
+  <rect x="220" y="80" width="360" height="180" fill="#f8f4e9" stroke="#1e3a2b" stroke-width="5"/>
+  <!-- Awning -->
+  <path d="M200 110 L600 110 L580 70 L220 70 Z" fill="#1e3a2b"/>
+  <rect x="220" y="110" width="45" height="22" fill="#1e3a2b"/>
+  <rect x="265" y="110" width="45" height="22" fill="#f8f4e9" stroke="#1e3a2b" stroke-width="3"/>
+  <rect x="310" y="110" width="45" height="22" fill="#1e3a2b"/>
+  <rect x="355" y="110" width="45" height="22" fill="#f8f4e9" stroke="#1e3a2b" stroke-width="3"/>
+  <rect x="400" y="110" width="45" height="22" fill="#1e3a2b"/>
+  <rect x="445" y="110" width="45" height="22" fill="#f8f4e9" stroke="#1e3a2b" stroke-width="3"/>
+  <rect x="490" y="110" width="45" height="22" fill="#1e3a2b"/>
+  <rect x="535" y="110" width="45" height="22" fill="#f8f4e9" stroke="#1e3a2b" stroke-width="3"/>
+  <!-- Door -->
+  <rect x="370" y="160" width="60" height="100" fill="#8a5a3b" stroke="#1e3a2b" stroke-width="4"/>
+  <circle cx="420" cy="212" r="4" fill="#f8f4e9"/>
+  <!-- Windows -->
+  <rect x="250" y="160" width="90" height="70" fill="#ffffff" stroke="#1e3a2b" stroke-width="4"/>
+  <rect x="460" y="160" width="90" height="70" fill="#ffffff" stroke="#1e3a2b" stroke-width="4"/>
+  <line x1="295" y1="160" x2="295" y2="230" stroke="#1e3a2b" stroke-width="3"/>
+  <line x1="505" y1="160" x2="505" y2="230" stroke="#1e3a2b" stroke-width="3"/>
+  <!-- Hanging leaf sign -->
+  <line x1="400" y1="40" x2="400" y2="60" stroke="#6e4630" stroke-width="4"/>
+  <circle cx="400" cy="42" r="26" fill="#8a5a3b"/>
+  <path d="M392 54 Q390 34 410 28 Q414 48 396 55 Z" fill="#e3ecdf"/>
+  <!-- Ground -->
+  <rect x="0" y="258" width="800" height="42" fill="#8a5a3b"/>
+  <!-- Caption -->
+  <text x="400" y="288" font-family="Arial, sans-serif" font-size="20" fill="#f8f4e9" text-anchor="middle">Our Café</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Envelope, telephone handset, and location pin">
+  <rect width="800" height="300" fill="#f8f4e9"/>
+  <!-- Envelope -->
+  <rect x="110" y="110" width="170" height="110" rx="8" fill="#ffffff" stroke="#1e3a2b" stroke-width="5"/>
+  <path d="M110 118 L195 175 L280 118" fill="none" stroke="#1e3a2b" stroke-width="5"/>
+  <!-- Telephone handset -->
+  <path d="M360 190 Q360 120 430 110 Q500 120 500 190 L470 195 Q468 150 430 145 Q392 150 390 195 Z" fill="#1e3a2b"/>
+  <rect x="352" y="185" width="42" height="30" rx="8" fill="#8a5a3b"/>
+  <rect x="466" y="185" width="42" height="30" rx="8" fill="#8a5a3b"/>
+  <!-- Location pin -->
+  <path d="M640 100 Q690 100 690 150 Q690 185 640 235 Q590 185 590 150 Q590 100 640 100 Z" fill="#8a5a3b" stroke="#1e3a2b" stroke-width="5"/>
+  <circle cx="640" cy="150" r="20" fill="#f8f4e9"/>
+  <!-- Caption -->
+  <text x="400" y="278" font-family="Arial, sans-serif" font-size="20" fill="#1e3a2b" text-anchor="middle">Contact Us</text>
+</svg>

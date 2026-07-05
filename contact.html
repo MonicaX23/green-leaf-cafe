@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Green Leaf Café. Find our address, opening hours, phone number, and email, or send us a message using the contact form.">
+  <title>Contact | Green Leaf Café</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Global header with site name and navigation -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-name">Green <span>Leaf</span> Café</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page banner -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Questions, feedback, or booking a table? We would love to hear from you.</p>
+      </div>
+    </section>
+
+    <!-- Contact image -->
+    <section class="section">
+      <div class="container">
+        <div class="section-image">
+          <img src="images/placeholder-contact.svg" alt="Illustration of an envelope, a telephone, and a location pin">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact details -->
+    <section class="section">
+      <div class="container">
+        <h2>Find Us</h2>
+        <ul class="contact-details">
+          <li><strong>Address:</strong> 123 Market Street, Georgetown</li>
+          <li><strong>Opening hours:</strong> Monday to Saturday, 8:00 AM to 6:00 PM</li>
+          <li><strong>Phone:</strong> +592 000 0000</li>
+          <li><strong>Email:</strong> hello@greenleafcafe.example</li>
+        </ul>
+        <p>We are located near the main shopping area and public transport routes.</p>
+      </div>
+    </section>
+
+    <!-- Contact form -->
+    <section class="section">
+      <div class="container">
+        <h2>Send Us a Message</h2>
+        <form id="contact-form" class="contact-form">
+
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <button type="submit" class="button">Send Message</button>
+
+          <!-- Shown by JavaScript when the form is valid and submitted -->
+          <p id="success-message" class="success-message" role="status" tabindex="-1">
+            Thank you for your message. We will reply as soon as we can.
+          </p>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-name">Green Leaf Café</p>
+      <p>123 Market Street, Georgetown</p>
+      <p>Open Monday to Saturday, 8:00 AM to 6:00 PM</p>
+      <p>Email: <a href="mailto:hello@greenleafcafe.example">hello@greenleafcafe.example</a></p>
+      <p>Phone: +592 000 0000</p>
+      <p class="copyright">&copy; 2026 Green Leaf Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Coffee cup with steam beside a green leaf">
+  <rect width="800" height="300" fill="#e3ecdf"/>
+  <!-- Saucer -->
+  <ellipse cx="330" cy="235" rx="120" ry="18" fill="#8a5a3b"/>
+  <!-- Cup body -->
+  <path d="M250 130 L262 220 Q265 235 330 235 Q395 235 398 220 L410 130 Z" fill="#ffffff" stroke="#1e3a2b" stroke-width="5"/>
+  <!-- Coffee surface -->
+  <ellipse cx="330" cy="132" rx="80" ry="12" fill="#6e4630"/>
+  <!-- Cup handle -->
+  <path d="M410 145 Q455 150 450 180 Q445 205 402 205" fill="none" stroke="#1e3a2b" stroke-width="8"/>
+  <!-- Steam lines -->
+  <path d="M305 105 Q295 85 305 70 Q315 55 305 40" fill="none" stroke="#8a5a3b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M355 105 Q345 85 355 70 Q365 55 355 40" fill="none" stroke="#8a5a3b" stroke-width="6" stroke-linecap="round"/>
+  <!-- Leaf -->
+  <path d="M540 210 Q540 110 630 90 Q640 180 560 212 Z" fill="#1e3a2b"/>
+  <path d="M552 202 Q580 160 622 100" fill="none" stroke="#e3ecdf" stroke-width="5" stroke-linecap="round"/>
+  <!-- Stem -->
+  <path d="M545 212 Q520 240 505 250" fill="none" stroke="#1e3a2b" stroke-width="6" stroke-linecap="round"/>
+  <!-- Caption -->
+  <text x="400" y="285" font-family="Arial, sans-serif" font-size="20" fill="#1e3a2b" text-anchor="middle">Green Leaf Café</text>
+</svg>
